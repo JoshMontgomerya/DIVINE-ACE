@@ -182,19 +182,19 @@ a:hover {
   
 }
 .blackjack {
-    background-image: url("images/BlackJack Table.png");
+    background-image: url("images/blackjack-cover.png");
 
 }
 
 
 
 .roulette {
-    background-image: url("images/Roulette Table.png");
+    background-image: url("images/roulette-cover.png");
  
 }
 
 .slots {
-      background-image: url("images/Slots.png");
+      background-image: url("images/slots-cover.png");
 
 }
 
