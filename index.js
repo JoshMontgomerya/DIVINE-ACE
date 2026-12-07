@@ -11,19 +11,47 @@ const RLtitle = document.querySelector("#RL-title");
 const SLtitle = document.querySelector("#SL-title");
 
 const BlackJack = document.querySelector(".blackjack");
+const Roulette = document.querySelector(".roulette");
+const Slots = document.querySelector(".slots");
 
-BJ.addEventListener("click", function() {
- window.location.href = "BlackJack.html";
-});
+if (BJ) {
+    BJ.addEventListener("click", function() {
+        window.location.href = "BlackJack.html";
+    });
+}
 
+if (RL) {
 RL.addEventListener("click", function() {
     window.location.href = "Roulette.html";
 });
+}
 
-SL.addEventListener("click", function() {
-    window.location.href = "Slots.html";
-});
+if (SL) {
+    SL.addEventListener("click", function() {
+        window.location.href = "Slots.html";
+    });
+}
 
-BJBTN.addEventListener("click", function(){
-console.log("button was clicked");
-}); 
+if (BJBTN) {
+    BJBTN.addEventListener("click", function(){
+        BJBTN.style.display = "none";
+        BJtitle.style.display = "none";
+        BlackJack.style.backgroundImage = "url(images/blackjack-game.png)";
+    });
+} 
+
+if (RLBTN) {
+    RLBTN.addEventListener("click", function(){
+            RLBTN.style.display = "none";
+            RLtitle.style.display = "none";
+            Roulette.style.backgroundImage = "url(images/roulette-game.png)";
+    });
+}
+
+if (SLBTN) {
+    SLBTN.addEventListener("click", function(){
+        SLBTN.style.display = "none";
+        SLtitle.style.display = "none";
+        Slots.style.backgroundImage = "url(images/slots-game.png)";
+    });
+}

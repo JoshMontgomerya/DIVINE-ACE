@@ -2,7 +2,6 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-
 }
 
 body {
@@ -17,14 +16,11 @@ body {
     font-size: clamp(2.5rem, 6vw, 8rem);
     color: #F8FAFC;
     -webkit-text-stroke: 3px #D4AF37;
- 
-
 }
 
 #brand-symbol {
     color: black;
     text-shadow: 0 0 0.5rem white;
-
 }
 
 a {
@@ -36,16 +32,14 @@ a {
     font-weight: bold;
 
      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
-    
     }
 
 a:hover {
     color: #F8FAFC;
     cursor: pointer;
 
-    transform: translateY(-8px); /* Smoothly floats the card upward */
-    text-shadow: 0 0 0.25rem rgba(255, 255, 255, 0.35); /* Luxurious gold ambient glow */
-
+    transform: translateY(-8px); 
+    text-shadow: 0 0 0.25rem rgba(255, 255, 255, 0.35); 
 }
 
 .nav-bar {
@@ -66,14 +60,12 @@ a:hover {
   
     font-size: 2rem;
     color:#D4AF37;
-
 }
 
 #logo-symbol {
     color: black;
     text-shadow: 0 0 4px white;
     -webkit-text-stroke: 2px #D4AF37;
-
 }
 
 #balance {
@@ -84,14 +76,12 @@ a:hover {
     font-size: 2rem;
     font-weight: bold;
     text-shadow: 0 0 2px black;
-
 }
 
 #balance-amount {
     color: #D4AF37;
     text-shadow: 0 0 2px black;
     font-weight: 500;
-
 }
 
 .game-cards {
@@ -106,11 +96,9 @@ a:hover {
    align-items: center;
    flex-wrap: wrap;
    gap: 9rem;
-
 }
 
 #BJ, #RL, #SL {
-    
     width: 90%;
     max-width: 18.75rem;
     min-height: 18.75rem; 
@@ -129,7 +117,6 @@ a:hover {
     flex-direction: column;
    
     transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-
 }
 
 #BJ:hover, #RL:hover, #SL:hover {
@@ -138,10 +125,9 @@ a:hover {
 
     border-color: #ffffff; 
     box-shadow: 0 0.8rem 1.8rem rgba(212, 175, 55, 0.35); 
-
 }
 
-#BJ-btn, #RL-btn, #SL-btn{
+#BJ-btn, #RL-btn{
     margin-top: 8rem;
 
     font-size: clamp(2.5rem, 6vw, 2.7rem);
@@ -158,14 +144,30 @@ a:hover {
     cursor: pointer;
     box-shadow: 0 0 5px black;
     transition: transform 0.40s ease, box-shadow 0.40s ease, border-color 0.40s ease;
-
 }
 
+#SL-btn {
+    margin-top: 2rem;
+
+    font-size: clamp(2.5rem, 6vw, 2.7rem);
+    font-weight: 700;
+    background-color: #14161D;
+    color: #D4AF37;
+
+    border: 2px solid #D4AF37;
+    border-radius: 0.5rem;
+    width: 90%;
+    max-width: 28rem;
+    min-height: 6.5rem;
+
+    cursor: pointer;
+    box-shadow: 0 0 5px black;
+    transition: transform 0.40s ease, box-shadow 0.40s ease, border-color 0.40s ease;
+}
 #BJ-btn:hover, #RL-btn:hover, #SL-btn:hover {
     transform: translateY(-8px); 
     border-color: #ffffff; 
     box-shadow: 0 0.8rem 1.6rem rgba(212, 175, 55, 0.35); 
-
 }
 
 
@@ -179,45 +181,45 @@ a:hover {
     width: 90%;
     min-height: 38rem;
     max-width: 75rem;
-  
 }
+
 .blackjack {
     background-image: url("images/blackjack-cover.png");
-
 }
-
-
 
 .roulette {
     background-image: url("images/roulette-cover.png");
- 
 }
 
 .slots {
       background-image: url("images/slots-cover.png");
-
+      padding-top: 12rem;
 }
 
-#BJ-title, #RL-title, #SL-title {
+#BJ-title, #RL-title {
     font-size: clamp(2.5rem, 6vw, 9rem);
     color: #14161D;
     -webkit-text-stroke: 1px #D4AF37; 
     text-shadow: 0 0 0.25rem black;
-
 }
 
+#SL-title {
+    font-size: clamp(2.5rem, 6vw, 9rem);
+    color: #14161D;
+    -webkit-text-stroke: 1px #D4AF37; 
+    text-shadow: 0 0 0.25rem black;
+    padding: 0.45rem 0;
+}
 .account-container {
     margin-top: 40px;
     display: flex;
     flex-direction: column;
     align-items: center;
     flex-wrap: wrap;
-   
 }
 
 
 .account-card {
-   
     margin: 2.2rem 0;
 
     font-size: clamp(2.5rem, 6vw, 3.5rem);
@@ -237,14 +239,12 @@ a:hover {
 
     cursor: pointer;
     transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
-
 }
 
 .account-card:hover {
     transform:translateY(-10px);
     border-color: #ffffff;
     box-shadow:0 0.8rem 1.5rem rgba(212, 175, 55, 0.35);
-
 }
 
 #home-a, #blackjack-a, #roulette-a, #slots-a, #account-a, #support-a {
@@ -266,7 +266,6 @@ a:hover {
     color: #E5E4E2;
     -webkit-text-stroke: 1px #D4AF37;
     text-align: center;
-
 }
 
 #support-title {
@@ -276,5 +275,4 @@ a:hover {
     color: #F8FAFC;
     -webkit-text-stroke: 1px #D4AF37; 
     text-shadow: 0 0 0.25rem black;
-
 }
