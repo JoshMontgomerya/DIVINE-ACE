@@ -40,7 +40,7 @@ if (BJBTN) {
     BJBTN.addEventListener("click", function(){
         BJBTN.style.display = "none";
         BJtitle.style.display = "none";
-        BlackJack.style.backgroundImage = "url(images/blackjack-game.png)";
+        BlackJack.style.backgroundImage = "url(images/game-background.png)";
     });
 } 
 
@@ -48,7 +48,7 @@ if (RLBTN) {
     RLBTN.addEventListener("click", function(){
             RLBTN.style.display = "none";
             RLtitle.style.display = "none";
-            Roulette.style.backgroundImage = "url(images/roulette-game.png)";
+            Roulette.style.backgroundImage = "url(images/game-background.png)";
     });
 }
 
@@ -56,7 +56,7 @@ if (SLBTN) {
     SLBTN.addEventListener("click", function(){
         SLBTN.style.display = "none";
         SLtitle.style.display = "none";
-        Slots.style.backgroundImage = "url(images/slots-game.png)";
+        Slots.style.backgroundImage = "url(images/game-background.png)";
     });
 }
 

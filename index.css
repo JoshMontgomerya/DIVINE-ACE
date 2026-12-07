@@ -10,12 +10,14 @@ body {
     background-color: #0B0C10;
     
     text-align: center;
+    cursor: default;
 }
 
 .brand{
     font-size: clamp(2.5rem, 6vw, 8rem);
     color: #F8FAFC;
     -webkit-text-stroke: 3px #D4AF37;
+    cursor: default;
 }
 
 #brand-symbol {
@@ -62,12 +64,6 @@ a:hover {
     color:#D4AF37;
 }
 
-.logo:hover {
-    cursor: default;
-}
-
-
-
 #logo-symbol {
     color: black;
     text-shadow: 0 0 4px white;
@@ -76,7 +72,6 @@ a:hover {
 
 #balance {
     margin-right: 0.8rem;
-
     color: #E5E4E2;
     -webkit-text-stroke: 1px #D4AF37;
     font-size: 2rem;
@@ -133,8 +128,8 @@ a:hover {
     box-shadow: 0 0.8rem 1.8rem rgba(212, 175, 55, 0.35); 
 }
 
-#BJ-btn, #RL-btn{
-    margin-top: 8rem;
+#BJ-btn, #RL-btn, #SL-btn {
+    margin-top: 4.5rem;
 
     font-size: clamp(2.5rem, 6vw, 2.7rem);
     font-weight: 700;
@@ -152,24 +147,6 @@ a:hover {
     transition: transform 0.40s ease, box-shadow 0.40s ease, border-color 0.40s ease;
 }
 
-#SL-btn {
-    margin-top: 2rem;
-
-    font-size: clamp(2.5rem, 6vw, 2.7rem);
-    font-weight: 700;
-    background-color: #14161D;
-    color: #D4AF37;
-
-    border: 2px solid #D4AF37;
-    border-radius: 0.5rem;
-    width: 90%;
-    max-width: 28rem;
-    min-height: 6.5rem;
-
-    cursor: pointer;
-    box-shadow: 0 0 5px black;
-    transition: transform 0.40s ease, box-shadow 0.40s ease, border-color 0.40s ease;
-}
 #BJ-btn:hover, #RL-btn:hover, #SL-btn:hover {
     transform: translateY(-8px); 
     border-color: #ffffff; 
@@ -189,33 +166,23 @@ a:hover {
     max-width: 75rem;
 }
 
-.blackjack {
-    background-image: url("images/blackjack-cover.png");
+.blackjack, .roulette, .slots {
+    padding-top: 3rem;
+    background-image: url("images/game-background.png");
+
 }
 
-.roulette {
-    background-image: url("images/roulette-cover.png");
-}
 
-.slots {
-      background-image: url("images/slots-cover.png");
-      padding-top: 12rem;
-}
 
-#BJ-title, #RL-title {
-    font-size: clamp(2.5rem, 6vw, 9rem);
+#BJ-title, #RL-title, #SL-title  {
+    font-size: clamp(2.5rem, 8vw, 9rem);
     color: #14161D;
     -webkit-text-stroke: 1px #D4AF37; 
     text-shadow: 0 0 0.25rem black;
 }
 
-#SL-title {
-    font-size: clamp(2.5rem, 6vw, 9rem);
-    color: #14161D;
-    -webkit-text-stroke: 1px #D4AF37; 
-    text-shadow: 0 0 0.25rem black;
-    padding: 0.45rem 0;
-}
+
+
 .account-container {
     margin-top: 40px;
     display: flex;
@@ -285,11 +252,11 @@ a:hover {
 
 .profile-card {
     margin: 4rem auto 0 auto;
-    padding: 20rem;
+    padding: 20rem 25rem;
     max-width: 30rem;
     width: 90%;
-    background-color: #222531;
-    border: 4px solid #D4AF37;
+    background-color: #14161D;
+    border: 2px solid #D4AF37;
     border-radius: 2rem;
 }
 
