@@ -14,6 +14,10 @@ const BlackJack = document.querySelector(".blackjack");
 const Roulette = document.querySelector(".roulette");
 const Slots = document.querySelector(".slots");
 
+const profileBTN = document.querySelector("#profile-btn")
+const statsBTN = document.querySelector("#stats-btn")
+const settingsBTN = document.querySelector("#settings-btn")
+
 if (BJ) {
     BJ.addEventListener("click", function() {
         window.location.href = "BlackJack.html";
@@ -53,5 +57,14 @@ if (SLBTN) {
         SLBTN.style.display = "none";
         SLtitle.style.display = "none";
         Slots.style.backgroundImage = "url(images/slots-game.png)";
+    });
+}
+
+
+
+if (profileBTN) {
+    profileBTN.addEventListener("click", function(){
+     window.location.href = "Profile.html";
+
     });
 }
