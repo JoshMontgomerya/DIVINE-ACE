@@ -169,7 +169,7 @@ a:hover {
 .blackjack, .roulette, .slots {
     padding-top: 3rem;
     background-image: url("images/game-background.png");
-
+border: 1px solid #D4AF37;
 }
 
 
